@@ -244,7 +244,7 @@ with col2:
     st.markdown(f'<div class="profile-line"><b>Device Use Before Bed:</b> {device_use}</div>', unsafe_allow_html=True)
 
     if prediction == "Good":
-        image_path = "img/img4.webp"
+        image_path = "img/img4.jpg"
     elif prediction == "Average":
         image_path = "img/img1.jpg"
     else:
